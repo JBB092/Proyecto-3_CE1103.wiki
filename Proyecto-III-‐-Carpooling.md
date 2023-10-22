@@ -1,10 +1,10 @@
 # Instituto Tecnológico de Costa Rica
-##Proyecto III - Carpooling 
+## Proyecto III - Carpooling 
 ## Algoritmos y Estructuras de Datos I (CE1103)
-### Estudiantes:
+### Estudiante 
 - Jose Bernardo Barquero Bonilla
 - Adrián Muñoz Alvarado
 - Sergio Salazar Núñez
 - Alejandro Solís Bolaños
-### Profesor:
+### Profesor 
 - Luis Alonso Barboza Artavia
