@@ -5,6 +5,6 @@
 - José Bernardo Barquero Bonilla 
 - Adrián Muñoz Alvarado
 - Sergio Salazar Núñez
-- Alejandro Solís 
+- Alejandro Solís Bolaños
 ### Profesor
 - Luis Alonso Barboza Artavia
