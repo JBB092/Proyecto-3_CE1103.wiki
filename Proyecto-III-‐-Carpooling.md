@@ -6,5 +6,5 @@
 - Adrián Muñoz Alvarado
 - Sergio Salazar Núñez
 - Alejandro Solís Bolaños
-###Profesor:
+### Profesor:
 - Luis Alonso Barboza Artavia
