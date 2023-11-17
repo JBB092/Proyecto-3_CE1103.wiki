@@ -6,3 +6,8 @@ El proyecto consiste en desarrollar una aplicación móvil que promueva el Carpo
 #### Grafo (Graph)
 
 ### Algoritmos Desarrollados 
+
+# Método algoritmoFloyd:
+* Parámetro: Una matriz de adyacencia matrizAdj que representa el grafo ponderado.
+* Retorna: Una cadena que contiene la matriz de caminos más cortos y una lista de los diferentes caminos más cortos entre los vértices.
+* Descripción:Se inicializa una matriz matrizpesos con la misma información que la matriz de adyacencia.Se inicializan las matrices caminos y caminosAux para almacenar la información de los caminos más cortos.Se realiza un bucle triple para iterar sobre los vértices y actualizar los caminos más cortos utilizando el algoritmo de Floyd-Warshall.Se construye una cadena que representa la matriz de caminos más cortos.Se construye otra cadena que representa los diferentes caminos más cortos entre los vértices.
