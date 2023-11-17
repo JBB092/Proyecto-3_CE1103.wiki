@@ -4,10 +4,16 @@ El proyecto consiste en desarrollar una aplicación móvil que promueva el Carpo
 ### Estructuras de Datos Desarrolladas
 
 #### Grafo (Graph)
+Para el proyecto se implementó las estructuras de datos generales llamadas grafos, estas son estructuras de datos que estan compuestas por nodos que representan entidades del problema que se esté abordando, en este caso, se tratan de cantones y la empresa, tambien se componen de aristas que representan las relaciones entre nodos, en este caso, representan los tiempos que toma ir de canton en canton el cual seria un valor entre 1 y 10 segundos. Existen grafos no dirigidos los cuales sencillamente permiten ir de un nodo A a un nodo B y vicevera, basicamente como lo habiamos definido anteriormente, sin embargo, tambien existen los grafos no dirigidos los cuales son grafos en los que en una dirección por ejemplo del noda A al nodo B te puede tomar 7 segundos mientras que del nodo B al nodo A te puede tomar 3 segundos, en la vida real esto podria representar una subida a una colina de tal forma que subirla es más costosa que bajarla, tambien se pueden implementar ejemplos en nuestro proyecto como que en una calle solo se disponga de una dirección para conducir y no de forma contraria.
+Los grafos en programación pueden ser facilmente representados mediante arrays de arrays conocidos como matrices de adyacencia o solo con un array, en nuestro caso se empleó un array de arrays, el cual de acuerdo con las necesiades del problema se empleo un algoritmo que creara un array de arrays de 41 columnas por 41 fila correspondente a 41 cantones de Costa Rica, asignando de forma aletoria pesos de 1 a 10 segundos y a su vez de 0 o 999, estos ultimos para indicar los casos en que va de un canton al mismo canton lo cual no tendria mucho sentido y para indicar que de un canton a otro canton tiene un camino infinito haciendo analogia a que no hay un camino o arista entre esos cantones.
 
 ### Algoritmos Desarrollados 
-
-#### Método algoritmoFloyd:
-* Parámetro: Una matriz de adyacencia "matrizAdj" que representa el grafo ponderado.
-* Retorna: Una cadena que contiene la matriz de caminos más cortos y una lista de los diferentes caminos más cortos entre los vértices.
-* Descripción:Se inicializa una matriz matrizpesos con la misma información que la matriz de adyacencia.Se inicializan las matrices "caminos" y "caminosAux" para almacenar la información de los caminos más cortos.Se realiza un bucle triple para iterar sobre los vértices y actualizar los caminos más cortos utilizando el algoritmo de Floyd-Warshall.Se construye una cadena que representa la matriz de caminos más cortos.Se construye otra cadena que representa los diferentes caminos más cortos entre los vértices.
+Se creó la clase Grafo la cual contempla con los algoritmos o metodos necesarios para analizar y abordar el problema, estos metodos los abordaremos acontinuación:
+#### Método ciudadescaminocorto:
+* Parámetro: Una matriz de adyacencia "matrizAdj" que representa el grafo ponderado, una posicion(entero) asocidado al canton de partida, una posicion(entero) asocidado al canton de llegada.
+* Retorna: Un array que contiene como primer elemento el peso total que tomar ir del canton de partida al canton de llegada, seguido de las posciones corespondientes de los cantones intermedios por los cuales se requiere pasar.
+* Descripción:Se inicializan las matrices "caminos" y "caminosAux" para almacenar la información de los caminos más cortos.Se realiza un bucle triple para iterar sobre los vértices y actualizar los caminos más cortos utilizando el algoritmo de Floyd-Warshall.Se construye el array de respuesta a retornar con lo solicitado.
+#### Método caminosRecursivo:
+* Parámetro: Dos paramentros enteros para analizar los elementos de la matriz de caminosauxiliares, matriz de caminos auxiliares, un string de camino recorrido para almacenar la respuesta.
+* Retorna: Un String con enteros entre comas.
+* Descripción: Es un metodo recursivo el cual verifica mediante un caso base si estamos analizando un caso en el cual no hay cantones de por medio, en caso de que no sea asi se llama recursivamente para que almacene todos los cantones que esten de por medio recursivamente. Este metodo tambien es parte del algoritmo e Floyd-Warshall.
