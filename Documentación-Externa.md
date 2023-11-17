@@ -18,3 +18,7 @@ Se creó la clase Grafo la cual contempla con los algoritmos o metodos necesario
 * Parámetro: Dos paramentros enteros para analizar los elementos de la matriz de caminosauxiliares, matriz de caminos auxiliares, un string de camino recorrido para almacenar la respuesta.
 * Retorna: Un String con enteros entre comas.
 * Descripción: Es un metodo recursivo el cual verifica mediante un caso base si estamos analizando un caso en el cual no hay cantones de por medio, en caso de que no sea asi se llama recursivamente para que almacene todos los cantones que esten de por medio recursivamente. Este metodo tambien es parte del algoritmo e Floyd-Warshall.
+#### Método InsertionSort:
+* Parámetro: Recibe un array de enteros.
+* Retorna: Un array ordenado.
+* Descripción: Es un metodo de ordenamiento el cual primero declara dos variables de tipo entero llamadas 'in' y 'out'. Este bucle recorre el array desde el segundo elemento hasta el final. Se almacena temporalmente el valor del elemento actual en la variable temp.Se inicializa el índice in con el valor de out.Se inicia un bucle while que compara el elemento temporal con los elementos anteriores. Mientras el elemento anterior sea mayor o igual al elemento temporal y no hayamos llegado al inicio del array, se desplazan los elementos mayores una posición hacia adelante.Se asigna el valor temporal en la posición correcta del array ordenado.
